@@ -9,7 +9,7 @@ export default function Home() {
       <Navigation />
       <Hero />
       <SelectedWorks/>
-      <Hero />
+      {/* <Hero /> */}
     </main>
   );
 }
