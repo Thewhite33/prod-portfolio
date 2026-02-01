@@ -1,0 +1,156 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  color: #fff;
+  transition: color 0.3s ease;
+  pointer-events: none;
+}
+
+.nav > * {
+  pointer-events: all;
+}
+
+.nav.dark {
+  color: #000;
+}
+
+.logo {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: inherit;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.navMenu {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.navMenu a {
+  color: inherit;
+  text-decoration: none;
+  font-size: clamp(0.9rem, 1.1vw, 1.1rem);
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: opacity 0.3s ease;
+  white-space: nowrap;
+}
+
+.navMenu a:hover {
+  opacity: 0.7;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 0.5rem;
+  font-size: clamp(0.9rem, 1.1vw, 1.1rem);
+  color: inherit;
+  align-items: center;
+  letter-spacing: 0.15em;
+}
+
+.socialLinks a {
+  font-size: inherit;
+}
+
+.scrollArrow {
+  position: fixed;
+  top: 2rem;
+  right: 3rem;
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.scrollArrow:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.scrollArrow.dark {
+  background: rgba(0, 0, 0, 0.05);
+  border-color: rgba(0, 0, 0, 0.2);
+}
+
+.scrollArrow.dark:hover {
+  background: rgba(0, 0, 0, 0.1);
+  border-color: rgba(0, 0, 0, 0.4);
+}
+
+.scrollArrow svg {
+  width: 20px;
+  height: 20px;
+  fill: #fff;
+}
+
+.scrollArrow.dark svg {
+  fill: #000;
+}
+
+.mobileMenuBtn {
+  display: none;
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .nav {
+    padding: 1.5rem 2rem;
+  }
+  
+  .scrollArrow {
+    right: 2rem;
+  }
+  
+  .navMenu {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav {
+    padding: 1rem 1.5rem;
+  }
+  
+  .navMenu {
+    display: none;
+  }
+  
+  .mobileMenuBtn {
+    display: block;
+  }
+  
+  .scrollArrow {
+    width: 40px;
+    height: 40px;
+    right: 1.5rem;
+    top: 1rem;
+  }
+  
+  .scrollArrow svg {
+    width: 16px;
+    height: 16px;
+  }
+}

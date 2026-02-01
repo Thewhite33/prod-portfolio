@@ -1,0 +1,153 @@
+.gallerySection {
+  position: relative;
+  background-color: #f5f5f5;
+  padding-top: 5vh;
+  z-index: 10;
+}
+
+.index {
+  position: fixed;
+  top: 2rem;
+  left: 3rem;
+  z-index: 900;
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  font-weight: 400;
+  line-height: 0.85;
+  color: #000;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.gallerySection:hover .index {
+  opacity: 1;
+}
+
+.indexNumber {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  display: block;
+}
+
+.indexSmall {
+  font-size: clamp(1.2rem, 2.5vw, 2.5rem);
+  display: inline;
+}
+
+.brands {
+  position: fixed;
+  top: 50%;
+  right: 3rem;
+  transform: translateY(-50%);
+  z-index: 900;
+  text-align: right;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.gallerySection:hover .brands {
+  opacity: 1;
+}
+
+.brandItem {
+  font-size: clamp(1.1rem, 1.8vw, 1.8rem);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.4rem;
+  opacity: 0.3;
+  transition: opacity 0.5s ease;
+  color: #000;
+  line-height: 1.2;
+}
+
+.brandItem.active {
+  opacity: 1;
+}
+
+.categoryLeft,
+.categoryRight {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 900;
+  font-family: "Italiana", serif;
+  font-size: clamp(0.9rem, 1.2vw, 1.2rem);
+  font-style: italic;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  color: #000;
+  pointer-events: none;
+}
+
+.categoryLeft {
+  left: 3%;
+}
+
+.categoryRight {
+  right: 3%;
+}
+
+.categoryLeft.active,
+.categoryRight.active {
+  opacity: 1;
+}
+
+.gallery {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 1024px) {
+  .index {
+    left: 2rem;
+  }
+  
+  .brands {
+    top: auto;
+    bottom: 2rem;
+    right: 2rem;
+    transform: none;
+  }
+  
+  .categoryLeft,
+  .categoryRight {
+    top: auto;
+    bottom: 50%;
+    transform: translateY(50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .index {
+    top: 1rem;
+    left: 1.5rem;
+  }
+  
+  .brands {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.3rem 1rem;
+    text-align: left;
+    bottom: 1rem;
+    right: 1.5rem;
+  }
+  
+  .brandItem {
+    font-size: 0.85rem;
+    margin-bottom: 0;
+  }
+  
+  .categoryLeft,
+  .categoryRight {
+    font-size: 0.8rem;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    bottom: 6rem;
+    text-align: center;
+  }
+  
+  .categoryRight {
+    bottom: 5rem;
+  }
+}
