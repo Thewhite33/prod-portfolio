@@ -2,6 +2,8 @@ import Navigation from '@/components/Navigation';
 import Hero from '@/components/Hero';
 import Gallery from '@/components/Gallery';
 import SelectedWorks from './test/page';
+import About from '@/components/About';
+import ExpertiseGrid from '@/components/ExpertiseGrid';
 
 export default function Home() {
   return (
@@ -9,6 +11,8 @@ export default function Home() {
       <Navigation />
       <Hero />
       <SelectedWorks/>
+      <About/>
+      <ExpertiseGrid/>
       {/* <Hero /> */}
     </main>
   );

@@ -261,11 +261,7 @@ export default function SelectedWorks() {
                 <div className="absolute w-[200%] h-[1px] bg-black top-[70%] -left-[50%] -rotate-[15deg] origin-center" />
             </div>
 
-            {/* NEW APPROACH: Sticky Container
-        1. 'sticky top-0 h-screen': Sticks to viewport ONLY while inside this section.
-        2. 'pointer-events-none': Lets you scroll/click through it.
-        3. 'overflow-hidden': Ensures nothing accidentally bleeds out.
-      */}
+            
             <div className="sticky top-0 left-0 w-full h-screen pointer-events-none z-20 flex flex-col justify-between overflow-hidden">
 
                 {/* Top UI Layer (Brands & Categories) */}
@@ -289,7 +285,7 @@ export default function SelectedWorks() {
                             <div
                                 key={project.id}
                                 ref={(el) => (brandRefs.current[i] = el)}
-                                className={`text-[clamp(0.9rem,2vw,2rem)] lg:text-[clamp(1.2rem,2vw,2rem)] font-normal tracking-wide transition-opacity duration-500 mb-0 lg:mb-1
+                                className={`text-[clamp(0.9rem,2vw,2rem)] lg:text-[clamp(1.2rem,2vw,2rem)] font-normal tracking-wide transition-opacity text-[#ff6b35] duration-500 mb-0 lg:mb-1
                   ${i === 0 ? 'opacity-100' : 'opacity-30'}`}
                             >
                                 {project.brand}

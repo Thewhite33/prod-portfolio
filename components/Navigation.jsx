@@ -16,10 +16,6 @@ export default function Navigation() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
   return (
     <>
       {/* Navigation */}
@@ -34,63 +30,61 @@ export default function Navigation() {
           }
         `}
       >
-        <div className="text-2xl font-bold tracking-tight capitalize">
-          Prototype
+        {/* Logo Section */}
+        <div className="text-2xl font-normal tracking-wide">
+          DOP Sree
         </div>
         
-        <div className="hidden md:flex gap-10 items-center">
+        {/* Center Links */}
+        <div className="hidden md:flex gap-8 items-center text-base font-medium">
           <Link 
-            href="#works" 
-            className="text-sm font-normal tracking-[0.15em] uppercase hover:opacity-70 transition-opacity"
+            href="/" 
+            className="text-[#ff6b35] border-b-2 border-[#ff6b35] pb-1 transition-opacity"
           >
-            WORKS
+            Home
+          </Link>
+          <Link 
+            href="#projects" 
+            className="hover:text-[#ff6b35] transition-colors pb-1"
+          >
+            Projects
+          </Link>
+          <Link 
+            href="#albums" 
+            className="hover:text-[#ff6b35] transition-colors pb-1"
+          >
+            Albums
           </Link>
           <Link 
             href="#about" 
-            className="text-sm font-normal tracking-[0.15em] uppercase hover:opacity-70 transition-opacity"
+            className="hover:text-[#ff6b35] transition-colors pb-1"
           >
-            ABOUT
+            About
           </Link>
           <Link 
             href="#contact" 
-            className="text-sm font-normal tracking-[0.15em] uppercase hover:opacity-70 transition-opacity"
+            className="hover:text-[#ff6b35] transition-colors pb-1"
           >
-            CONTACT
+            Contact
           </Link>
-          <div className="flex gap-2 items-center text-sm tracking-[0.15em] uppercase">
-            <Link href="#ig" className="hover:opacity-70 transition-opacity">IG</Link>
-            <span>/</span>
-            <Link href="#yt" className="hover:opacity-70 transition-opacity">YT</Link>
-          </div>
+        </div>
+
+        {/* Right Action Button (IMDb) */}
+        <div className="hidden md:block">
+          <Link 
+            href="https://www.imdb.com" 
+            target="_blank"
+            className="bg-[#fccb06] text-black font-bold px-8 py-2.5 rounded-full hover:bg-[#e3b605] transition-colors"
+          >
+            IMDb
+          </Link>
         </div>
         
+        {/* Mobile Menu Icon */}
         <button className="md:hidden text-2xl">
           ☰
         </button>
       </nav>
-
-      {/* Scroll Arrow Button */}
-      {/* <div 
-        onClick={scrollToTop}
-        className={`
-          fixed top-6 right-8 w-12 h-12 z-[1000]
-          rounded-lg cursor-pointer
-          flex items-center justify-center
-          transition-all duration-300 ease-in-out
-          ${isScrolled
-            ? 'bg-black/5 border-2 border-black/20 hover:bg-black/10 hover:border-black/40'
-            : 'bg-white/10 border-2 border-white/30 hover:bg-white/20 hover:border-white/50'
-          }
-        `}
-      >
-        <svg 
-          viewBox="0 0 24 24" 
-          xmlns="http://www.w3.org/2000/svg"
-          className={`w-5 h-5 ${isScrolled ? 'fill-black' : 'fill-white'}`}
-        >
-          <path d="M7 14l5-5 5 5z"/>
-        </svg>
-      </div> */}
     </>
   );
 }
