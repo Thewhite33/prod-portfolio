@@ -11,7 +11,7 @@ const stats = [
 
 const About = () => {
     return (
-        <div className="min-h-screen bg-background overflow-hidden">
+        <div id='about' className="min-h-screen bg-background overflow-hidden">
 
             {/* Hero */}
             <section className="relative flex flex-col justify-center min-h-screen px-8 pt-24 z-10">

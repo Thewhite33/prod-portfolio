@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
+import { motion } from "framer-motion";
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Bebas_Neue, Italiana } from 'next/font/google';
@@ -222,11 +223,11 @@ export default function SelectedWorks() {
     const handlePlayButtonClick = (e, index) => {
         e.stopPropagation(); // Prevent event bubbling
         const video = videoRefs.current[index];
-        
+
         if (playingIndex !== null && videoRefs.current[playingIndex]) {
             videoRefs.current[playingIndex].pause();
         }
-        
+
         if (video) {
             video.play();
             setPlayingIndex(index);
@@ -252,16 +253,25 @@ export default function SelectedWorks() {
     return (
         <div
             ref={mainContainerRef}
-            id="works"
+            id="project"
             className={`gallery-section ${bebas.variable} ${italiana.variable} bg-[#f5f5f5] text-black min-h-screen font-bebas relative z-10`}
         >
+            <motion.h2
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6 }}
+                className="text-3xl pt-32 text-center -mb-20 md:text-5xl font-bold text-foreground tracking-tight"
+            >
+                SELECTED WORKS
+            </motion.h2>
             {/* Background Lines (Absolute to this section, so they don't bleed) */}
             <div className="absolute top-0 left-0 w-full h-full -z-10 opacity-[0.05] pointer-events-none overflow-hidden">
                 <div className="absolute w-[200%] h-[1px] bg-black top-[30%] -left-[50%] -rotate-[15deg] origin-center" />
                 <div className="absolute w-[200%] h-[1px] bg-black top-[70%] -left-[50%] -rotate-[15deg] origin-center" />
             </div>
 
-            
+
             <div className="sticky top-0 left-0 w-full h-screen pointer-events-none z-20 flex flex-col justify-between overflow-hidden">
 
                 {/* Top UI Layer (Brands & Categories) */}
@@ -294,10 +304,10 @@ export default function SelectedWorks() {
                     </div>
 
                     {/* Category Left */}
-                    
+
 
                     {/* Category Right */}
-                    
+
                 </div>
             </div>
 
@@ -349,7 +359,7 @@ export default function SelectedWorks() {
                 ))}
             </section>
 
-            
+
         </div>
     );
 }
