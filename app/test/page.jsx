@@ -23,83 +23,91 @@ const italiana = Italiana({
 const projects = [
     {
         id: 0,
-        brand: "MARC JACOBS",
-        catLeft: "Valentine's Day",
-        catRight: "Fashion",
-        img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1000&h=625&fit=crop",
-        video: "https://youtu.be/0Q4yhrkwn7c?si=ID7-ymf0lyx4RAer"
+        brand: "Dhak Dhak",
+        img: "https://m.media-amazon.com/images/M/MV5BNGRiODk4ZDYtMmFkYy00OWM0LTk0NGQtYzhmZjE5NDVjYTcxXkEyXkFqcGc@._V1_FMjpg_UX819_.jpg",
+        video: "https://www.youtube.com/watch?v=A33H3ddSOcM",
+        videoType: "youtube"
     },
     {
         id: 1,
-        brand: "LINVOSGES",
+        brand: "NUSH Athleisure",
         catLeft: "Home Decor",
         catRight: "Lifestyle",
-        img: "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=1000&h=625&fit=crop",
-        video: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        img: "https://i.ytimg.com/vi/4F0yeejIJyU/maxresdefault.jpg",
+        video: "https://www.youtube.com/watch?v=4F0yeejIJyU",
+        videoType:"youtube"
     },
     {
         id: 2,
-        brand: "LUTRON",
+        brand: "Lavie Love List",
         catLeft: "Technology",
         catRight: "Innovation",
-        img: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=1000&h=625&fit=crop",
-        video: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        img: "https://img.youtube.com/vi/TyfJGIIMGXE/maxresdefault.jpg",
+        video: "https://www.youtube.com/watch?v=TyfJGIIMGXE",
+        videoType:"youtube"
     },
     {
         id: 3,
-        brand: "BEAU MAGAZINE",
+        brand: "Melorra Jewellery",
         catLeft: "Editorial",
         catRight: "Beauty",
-        img: "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=1000&h=625&fit=crop",
-        video: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        img: "https://img.youtube.com/vi/mAWqHr8gRdQ/maxresdefault.jpg",
+        video: "https://www.youtube.com/watch?v=mAWqHr8gRdQ",
+        videoType: "youtube"
     },
     {
         id: 4,
-        brand: "L'ARTISAN PARFUMEUR",
+        brand: "Mathrubhumi Football",
         catLeft: "Fragrance",
         catRight: "Luxury",
-        img: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=1000&h=625&fit=crop",
-        video: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+        img: "https://img.youtube.com/vi/pnDCG4w-vzQ/maxresdefault.jpg",
+        video: "https://www.youtube.com/watch?v=pnDCG4w-vzQ",
+        videoType: "youtube"
     },
     {
         id: 5,
-        brand: "MIU MIU",
+        brand: "Green Valley",
         catLeft: "Campaign",
         catRight: "Fashion",
-        img: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=1000&h=625&fit=crop",
-        video: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+        img: "https://img.youtube.com/vi/10GWYCt8DDM/maxresdefault.jpg",
+        video: "https://www.youtube.com/watch?v=10GWYCt8DDM",
+        videoType: "youtube"
     },
     {
         id: 6,
-        brand: "HERMÈS",
+        brand: "UST Global",
         catLeft: "Heritage",
         catRight: "Luxury",
-        img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1000&h=625&fit=crop",
-        video: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+        img: "https://img.youtube.com/vi/PVWWUbaIVek/maxresdefault.jpg",
+        video: "https://www.youtube.com/watch?v=PVWWUbaIVek",
+        videoType: "youtube"
     },
     {
         id: 7,
-        brand: "LOUIS VUITTON",
+        brand: "Tere Labh Pe",
         catLeft: "Travel",
         catRight: "Fashion",
-        img: "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=1000&h=625&fit=crop",
-        video: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+        img: "https://img.youtube.com/vi/neFSdEeukrs/maxresdefault.jpg",
+        video: "https://www.youtube.com/watch?v=neFSdEeukrs",
+        videoType: "youtube"
     },
     {
         id: 8,
-        brand: "BACCARAT",
+        brand: "Meri Akhiyaan",
         catLeft: "Crystal",
         catRight: "Luxury",
-        img: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=1000&h=625&fit=crop",
-        video: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4"
+        img: "https://img.youtube.com/vi/CAJa4QtfFVY/maxresdefault.jpg",
+        video: "https://www.youtube.com/watch?v=CAJa4QtfFVY",
+        videoType: "youtube"
     },
     {
         id: 9,
-        brand: "PUSSPUSS MAGAZINE",
+        brand: "Roz Roz Tumko",
         catLeft: "Editorial",
         catRight: "Culture",
-        img: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=1000&h=625&fit=crop",
-        video: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+        img: "https://img.youtube.com/vi/nm1KotYdngc/maxresdefault.jpg",
+        video: "https://www.youtube.com/watch?v=nm1KotYdngc",
+        videoType: "youtube"
     }
 ];
 
@@ -117,19 +125,29 @@ export default function SelectedWorks() {
 
     const [playingIndex, setPlayingIndex] = useState(null);
 
+    // Handles both youtu.be shortlinks and full youtube.com/watch?v= URLs
+    const getYouTubeEmbedUrl = (url) => {
+        let id;
+        if (url.includes("youtu.be/")) {
+            id = url.split("youtu.be/")[1]?.split("?")[0];
+        } else if (url.includes("watch?v=")) {
+            id = new URLSearchParams(url.split("?")[1]).get("v");
+        }
+        return `https://www.youtube.com/embed/${id}?autoplay=1&mute=0&controls=1&rel=0`;
+    };
+
     useEffect(() => {
         gsap.registerPlugin(ScrollTrigger);
 
         const ctx = gsap.context(() => {
 
             // 1. The "Traveler" Number Animation
-            // This still works with Sticky! It moves the number inside the sticky container.
             if (indexContainerRef.current && galleryRef.current) {
                 gsap.to(indexContainerRef.current, {
-                    y: () => window.innerHeight - 300, // Travel distance
+                    y: () => window.innerHeight - 300,
                     ease: "none",
                     scrollTrigger: {
-                        trigger: galleryRef.current, // Start moving when gallery starts
+                        trigger: galleryRef.current,
                         start: "top top",
                         end: "bottom bottom",
                         scrub: true,
@@ -221,17 +239,32 @@ export default function SelectedWorks() {
     };
 
     const handlePlayButtonClick = (e, index) => {
-        e.stopPropagation(); // Prevent event bubbling
-        const video = videoRefs.current[index];
+        e.stopPropagation();
 
-        if (playingIndex !== null && videoRefs.current[playingIndex]) {
-            videoRefs.current[playingIndex].pause();
+        // If same item is playing, toggle it off
+        if (playingIndex === index) {
+            // Stop MP4 if applicable
+            if (!projects[index].videoType && videoRefs.current[index]) {
+                videoRefs.current[index]?.pause?.();
+            }
+            setPlayingIndex(null);
+            return;
         }
 
-        if (video) {
-            video.play();
-            setPlayingIndex(index);
+        // Stop previously playing MP4 (YouTube stops automatically when src clears via state)
+        if (playingIndex !== null) {
+            const prevProject = projects[playingIndex];
+            if (!prevProject.videoType && videoRefs.current[playingIndex]) {
+                videoRefs.current[playingIndex]?.pause?.();
+            }
         }
+
+        setPlayingIndex(index);
+    };
+
+    const handleCloseYouTube = (e, index) => {
+        e.stopPropagation();
+        setPlayingIndex(null);
     };
 
     const handleVideoClick = (e, index) => {
@@ -265,22 +298,21 @@ export default function SelectedWorks() {
             >
                 SELECTED WORKS
             </motion.h2>
-            {/* Background Lines (Absolute to this section, so they don't bleed) */}
+
+            {/* Background Lines */}
             <div className="absolute top-0 left-0 w-full h-full -z-10 opacity-[0.05] pointer-events-none overflow-hidden">
                 <div className="absolute w-[200%] h-[1px] bg-black top-[30%] -left-[50%] -rotate-[15deg] origin-center" />
                 <div className="absolute w-[200%] h-[1px] bg-black top-[70%] -left-[50%] -rotate-[15deg] origin-center" />
             </div>
 
-
+            {/* Sticky UI Layer */}
             <div className="sticky top-0 left-0 w-full h-screen pointer-events-none z-20 flex flex-col justify-between overflow-hidden">
-
-                {/* Top UI Layer (Brands & Categories) */}
                 <div className="w-full h-full relative">
 
-                    {/* Traveling Index Counter - top-32 to clear navbar */}
+                    {/* Traveling Index Counter */}
                     <div
                         ref={indexContainerRef}
-                        className="absolute top-32 left-8  z-[50] flex flex-row items-end font-normal pointer-events-none"
+                        className="absolute top-32 left-8 z-[50] flex flex-row items-end font-normal pointer-events-none"
                     >
                         <span ref={indexNumberRef} className="text-[clamp(3rem,6vw,6rem)] leading-[0.8] block">01</span>
                         <span className="text-[clamp(1.5rem,3vw,3rem)] leading-[1] opacity-60 ml-1 block pb-1">/10</span>
@@ -288,34 +320,28 @@ export default function SelectedWorks() {
 
                     {/* Brand List - Pinned Right */}
                     <div className="absolute transition-all duration-500
-            bottom-4 right-4 grid grid-cols-2 gap-x-4 gap-y-1 text-left
-            lg:top-1/2 lg:bottom-auto lg:right-8 lg:-translate-y-1/2 lg:block lg:text-right"
+                        bottom-4 right-4 grid grid-cols-2 gap-x-4 gap-y-1 text-left
+                        lg:top-1/2 lg:bottom-auto lg:right-8 lg:-translate-y-1/2 lg:block lg:text-right"
                     >
                         {projects.map((project, i) => (
                             <div
                                 key={project.id}
                                 ref={(el) => (brandRefs.current[i] = el)}
                                 className={`text-[clamp(0.9rem,2vw,2rem)] lg:text-[clamp(1.2rem,2vw,2rem)] font-normal tracking-wide transition-opacity text-[#ff6b35] duration-500 mb-0 lg:mb-1
-                  ${i === 0 ? 'opacity-100' : 'opacity-30'}`}
+                                    ${i === 0 ? 'opacity-100' : 'opacity-30'}`}
                             >
                                 {project.brand}
                             </div>
                         ))}
                     </div>
 
-                    {/* Category Left */}
-
-
-                    {/* Category Right */}
-
                 </div>
             </div>
 
-            {/* Intro Spacer - Height of 15vh pushes the gallery down slightly */}
+            {/* Intro Spacer */}
             <div className="h-[15vh] w-full" />
 
             <section ref={galleryRef} className="relative w-full z-10 -mt-[100vh]">
-
                 {projects.map((project, i) => (
                     <div
                         key={project.id}
@@ -326,31 +352,74 @@ export default function SelectedWorks() {
                             ref={(el) => (mediaRefs.current[i] = el)}
                             className="relative w-[90%] md:w-[75%] lg:w-[55%] max-w-[900px] aspect-[16/10] overflow-hidden bg-black shadow-[0_20px_60px_rgba(0,0,0,0.15)] opacity-0 scale-75 group pointer-events-auto"
                         >
+                            {/* Thumbnail Image */}
                             <img
                                 src={project.img}
                                 alt={project.brand}
                                 className={`absolute top-0 left-0 w-full h-full object-cover block transition-opacity duration-500 z-10
-                  ${playingIndex === i ? 'opacity-0' : 'opacity-100'}`}
+                                    ${playingIndex === i ? 'opacity-0' : 'opacity-100'}`}
                             />
 
-                            <video
-                                ref={(el) => (videoRefs.current[i] = el)}
-                                preload="none"
-                                onEnded={() => handleVideoEnd(i)}
-                                onClick={(e) => handleVideoClick(e, i)}
-                                className={`absolute top-0 left-0 w-full h-full object-cover transition-opacity duration-500
-                  ${playingIndex === i ? 'opacity-100 pointer-events-auto cursor-pointer z-20' : 'opacity-0 pointer-events-none invisible -z-10'}`}
-                            >
-                                <source src={project.id === 0 ? "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" : project.video} type="video/mp4" />
-                            </video>
+                            {/* YouTube iframe player */}
+                            {project.videoType === "youtube" && (
+                                <>
+                                    <iframe
+                                        src={playingIndex === i ? getYouTubeEmbedUrl(project.video) : null}
+                                        className={`absolute top-0 left-0 w-full h-full transition-opacity duration-500
+                                            ${playingIndex === i ? 'opacity-100 z-20' : 'opacity-0 -z-10 pointer-events-none'}`}
+                                        allow="autoplay; encrypted-media; fullscreen"
+                                        allowFullScreen
+                                    />
+                                    {/* Close button — needed because iframe blocks pointer events */}
+                                    {playingIndex === i && (
+                                        <button
+                                            onClick={(e) => handleCloseYouTube(e, i)}
+                                            className="absolute top-3 right-3 z-30 bg-white  text-black rounded-full w-12 h-12 flex items-center justify-center transition-all duration-200 hover:scale-110 cursor-pointer"
+                                            aria-label="Close video"
+                                        >
+                                            <svg
+                                                xmlns="http://www.w3.org/2000/svg"
+                                                width="18"
+                                                height="18"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                strokeWidth="2.5"
+                                                strokeLinecap="round"
+                                                strokeLinejoin="round"
+                                            >
+                                                <line x1="18" y1="6" x2="6" y2="18" />
+                                                <line x1="6" y1="6" x2="18" y2="18" />
+                                            </svg>
+                                        </button>
+                                    )}
+                                </>
+                            )}
 
+                            {/* MP4 video player */}
+                            {!project.videoType && (
+                                <video
+                                    ref={(el) => (videoRefs.current[i] = el)}
+                                    preload="none"
+                                    onEnded={() => handleVideoEnd(i)}
+                                    onClick={(e) => handleVideoClick(e, i)}
+                                    className={`absolute top-0 left-0 w-full h-full object-cover transition-opacity duration-500
+                                        ${playingIndex === i ? 'opacity-100 pointer-events-auto cursor-pointer z-20' : 'opacity-0 pointer-events-none invisible -z-10'}`}
+                                >
+                                    <source src={project.video} type="video/mp4" />
+                                </video>
+                            )}
+
+                            {/* Play button — hidden when YouTube is actively playing (iframe blocks it) */}
                             <button
                                 onClick={(e) => handlePlayButtonClick(e, i)}
-                                className={`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 
-                  w-[60px] h-[60px] lg:w-[80px] lg:h-[80px] 
-                  bg-white/90 rounded-full flex items-center justify-center 
-                  transition-all duration-500 hover:scale-110 hover:bg-white cursor-pointer z-30
-                  ${playingIndex === i ? 'opacity-20' : 'opacity-100'}`}
+                                className={`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
+                                    w-[60px] h-[60px] lg:w-[80px] lg:h-[80px]
+                                    bg-white/90 rounded-full flex items-center justify-center
+                                    transition-all duration-500 hover:scale-110 hover:bg-white cursor-pointer
+                                    ${playingIndex === i && project.videoType === 'youtube' ? 'opacity-0 pointer-events-none z-10' : 'z-30'}
+                                    ${playingIndex === i && !project.videoType ? 'opacity-20' : ''}
+                                    ${playingIndex !== i ? 'opacity-100' : ''}`}
                             >
                                 <div className="w-0 h-0 border-l-[15px] lg:border-l-[20px] border-l-black border-t-[9px] lg:border-t-[12px] border-t-transparent border-b-[9px] lg:border-b-[12px] border-b-transparent ml-1" />
                             </button>
@@ -358,8 +427,6 @@ export default function SelectedWorks() {
                     </div>
                 ))}
             </section>
-
-
         </div>
     );
 }
