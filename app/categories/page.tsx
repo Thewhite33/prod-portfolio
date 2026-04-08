@@ -415,7 +415,7 @@ const Projects = () => {
     return (
         <div className="min-h-screen bg-foreground text-primary-foreground">
             {/* Hero */}
-            {/* <Navigation /> */}
+            <Navigation />
             <section className="relative h-[340px] md:h-[420px] overflow-hidden flex items-end">
                 <img
                     src={'/i1.jpg'}

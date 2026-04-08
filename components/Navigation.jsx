@@ -5,11 +5,11 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 const NAV_ITEMS = [
-  { label: 'Home', id: 'home' },
-  { label: 'Projects', id: 'project' },
-  { label: 'About', id: 'about' },
-  { label: 'Expertise', id: 'expertise' },
-  { label: 'Contact', id: 'contact' },
+  { label: 'Home', id: 'home', link: '/' },
+  { label: 'Projects', id: 'project', link: '/' },
+  { label: 'About', id: 'about', link: '/' },
+  { label: 'Expertise', id: 'expertise', link: '/' },
+  { label: 'Contact', id: 'contact', link: '/' },
 ];
 
 export default function Navigation() {
@@ -17,6 +17,8 @@ export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
   const pathname = usePathname();
+
+  console.log(pathname)
 
   useEffect(() => {
     const handleScroll = () => {
@@ -35,7 +37,7 @@ export default function Navigation() {
       // This creates a detection zone: 
       // -100px from top (accounts for nav height)
       // -40% from bottom (don't highlight next section until it's well into view)
-      rootMargin: '-100px 0px -40% 0px', 
+      rootMargin: '-100px 0px -40% 0px',
       threshold: 0.1
     };
 
@@ -60,7 +62,7 @@ export default function Navigation() {
   const handleScrollTo = (e, id) => {
     e.preventDefault();
     setIsMobileMenuOpen(false);
-    
+
     // --- CHANGED: Force active state immediately on click ---
     setActiveSection(id);
 
@@ -69,10 +71,10 @@ export default function Navigation() {
     } else {
       const section = document.getElementById(id);
       if (section) {
-        const headerOffset = 80; 
+        const headerOffset = 80;
         const elementPosition = section.getBoundingClientRect().top;
         const offsetPosition = elementPosition + window.scrollY - headerOffset;
-        
+
         window.scrollTo({
           top: offsetPosition,
           behavior: 'smooth'
@@ -95,26 +97,31 @@ export default function Navigation() {
         `}
       >
         <div className={`text-2xl font-normal tracking-wide z-[1001] transition-colors ${isMobileMenuOpen ? 'text-black' : ''}`}>
-           DOP Sree
+          DOP Sree
         </div>
 
         <div className="hidden md:flex gap-8 items-center text-base font-medium">
           {NAV_ITEMS.map((item) => (
-            <a
+            <Link
               key={item.label}
-              href={`#${item.id}`}
-              onClick={(e) => handleScrollTo(e, item.id)}
+              // href={`#${item.id}`}
+              href={pathname === '/categories' ? `${item.link}` : `#${item.id}`}
+              onClick={(e) => {
+                if (pathname !== '/categories') {
+                  handleScrollTo(e, item.id);
+                }
+              }}
               className={`
                 transition-all duration-200 pb-1 border-b-2 cursor-pointer
-                ${activeSection === item.id 
-                  ? 'text-[#ff6b35] border-[#ff6b35]' 
+                ${activeSection === item.id
+                  ? 'text-[#ff6b35] border-[#ff6b35]'
                   : 'border-transparent hover:text-[#ff6b35]'}
               `}
             >
               {item.label}
-            </a>
+            </Link>
           ))}
-          
+
           <Link
             href="https://www.imdb.com"
             target="_blank"
@@ -124,7 +131,7 @@ export default function Navigation() {
           </Link>
         </div>
 
-        <button 
+        <button
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           className={`md:hidden text-3xl z-[1001] transition-colors ${isMobileMenuOpen ? 'text-black' : ''}`}
           aria-label="Toggle menu"
@@ -132,7 +139,7 @@ export default function Navigation() {
           {isMobileMenuOpen ? '✕' : '☰'}
         </button>
 
-        <div 
+        <div
           className={`
             fixed inset-0 bg-white z-[1000] flex flex-col justify-center items-center gap-8
             transition-transform duration-300 ease-in-out md:hidden
@@ -152,7 +159,7 @@ export default function Navigation() {
               {item.label}
             </a>
           ))}
-          
+
           <Link
             href="https://www.imdb.com"
             target="_blank"
