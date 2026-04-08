@@ -11,12 +11,12 @@ interface ExpertiseItem {
 const items: ExpertiseItem[] = [
     {
         title: "Films",
-        image: '/i1.jpg',
+        image: 'https://m.media-amazon.com/images/M/MV5BNGRiODk4ZDYtMmFkYy00OWM0LTk0NGQtYzhmZjE5NDVjYTcxXkEyXkFqcGc@._V1_FMjpg_UX819_.jpg',
         description: "From concept to final cut, we bring cinematic stories to life with professional film production services.",
     },
     {
         title: "Documentaries",
-        image: '/i1.jpg',
+        image: 'https://img.youtube.com/vi/LaXUi_0_AUM/maxresdefault.jpg',
         description: "Tell real stories that matter. Our documentary filmmaking captures truth with artistry and impact.",
     },
     {
@@ -26,17 +26,17 @@ const items: ExpertiseItem[] = [
     },
     {
         title: "Entertainment and Narrative Films",
-        image: '/i1.jpg',
+        image: 'https://img.youtube.com/vi/gYu2dEju6bI/maxresdefault.jpg',
         description: "Compelling narratives brought to screen with creative direction and cinematic excellence.",
     },
     {
         title: "Commercials and Advertisements",
-        image: '/i1.jpg',
+        image: 'https://img.youtube.com/vi/4F0yeejIJyU/maxresdefault.jpg',
         description: "Drive brand awareness with high-impact commercial content that resonates with your audience.",
     },
     {
         title: "Event and Live Streaming",
-        image: '/i1.jpg',
+        image: 'https://img.youtube.com/vi/PVWWUbaIVek/maxresdefault.jpg',
         description: "Capture and share the excitement of live events with multi-camera setups and live streaming.",
     },
     {
@@ -48,15 +48,14 @@ const items: ExpertiseItem[] = [
 
 const gridLayout = [
     // Row 1
-    { index: 0, className: "md:col-span-3 md:row-span-1" },
-    { index: 1, className: "md:col-span-2 md:row-span-1" },
-    { index: 2, className: "md:col-span-2 md:row-span-1" },
+    { index: 0, className: "md:col-span-4 md:row-span-1" },
+    { index: 1, className: "md:col-span-3 md:row-span-1" },
+    // { index: 2, className: "md:col-span-2 md:row-span-1" },
     // Row 2
     { index: 3, className: "md:col-span-2 md:row-span-1" },
     { index: 4, className: "md:col-span-3 md:row-span-1" },
-    // Row 3
-    { index: 5, className: "md:col-span-4 md:row-span-1" },
-    { index: 6, className: "md:col-span-3 md:row-span-1" },
+    { index: 5, className: "md:col-span-2 md:row-span-1" },
+    // { index: 6, className: "md:col-span-3 md:row-span-1" },
 ];
 
 const ExpertiseCard = ({ item, index }: { item: ExpertiseItem; index: number }) => {

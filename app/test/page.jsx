@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Bebas_Neue, Italiana } from 'next/font/google';
+import Link from 'next/link';
 
 // Font Configuration
 const bebas = Bebas_Neue({
@@ -35,7 +36,7 @@ const projects = [
         catRight: "Lifestyle",
         img: "https://i.ytimg.com/vi/4F0yeejIJyU/maxresdefault.jpg",
         video: "https://www.youtube.com/watch?v=4F0yeejIJyU",
-        videoType:"youtube"
+        videoType: "youtube"
     },
     {
         id: 2,
@@ -44,7 +45,7 @@ const projects = [
         catRight: "Innovation",
         img: "https://img.youtube.com/vi/TyfJGIIMGXE/maxresdefault.jpg",
         video: "https://www.youtube.com/watch?v=TyfJGIIMGXE",
-        videoType:"youtube"
+        videoType: "youtube"
     },
     {
         id: 3,
@@ -296,7 +297,7 @@ export default function SelectedWorks() {
                 transition={{ duration: 0.6 }}
                 className="text-3xl pt-32 text-center -mb-20 md:text-5xl font-bold text-foreground tracking-tight"
             >
-                SELECTED WORKS
+                PROJECTS
             </motion.h2>
 
             {/* Background Lines */}
@@ -427,6 +428,22 @@ export default function SelectedWorks() {
                     </div>
                 ))}
             </section>
+
+            <div className='flex justify-center pb-5'>
+                <Link href={'/categories'}>
+                    <motion.button
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.5, delay: 0.3 }}
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.97 }}
+                        className="mt-14 cursor-pointer px-8 py-3 border-2 text-white bg-[#ff6b35] border-[#ff6b35] rounded-full text-xl font-medium transition-colors duration-300"
+                    >
+                        View all Projects
+                    </motion.button>
+                </Link>
+            </div>
         </div>
     );
 }

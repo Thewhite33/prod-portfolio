@@ -46,7 +46,9 @@ const About = () => {
                         transition={{ duration: 0.8, delay: 0.5 }}
                         className="text-lg md:text-xl text-muted-foreground max-w-2xl mb-12 leading-relaxed"
                     >
-                        Cinematographer based in Mumbai, working primarily in Hindi, Marathi, and Malayalam cinema as well as Commercials.
+                        I’m 
+a Cinematographer based in Mumbai, working primarily in Hindi, 
+Marathi, and Malayalam cinema as well as Commercials.
                     </motion.p>
                     <motion.div
                         initial={{ opacity: 0, scale: 0.8 }}
@@ -87,7 +89,7 @@ const About = () => {
             </section>
 
             {/* About preview */}
-            <section className="px-8 py-24 border-t border-border relative z-10">
+            {/* <section className="px-8 py-24 border-t border-border relative z-10">
                 <div className="max-w-5xl mx-auto grid md:grid-cols-[200px_1fr] gap-12">
                     <FadeIn direction="left">
                         <h2 className="font-display text-2xl font-bold text-foreground">About me</h2>
@@ -112,7 +114,7 @@ const About = () => {
                         </FadeIn>
                     </div>
                 </div>
-            </section>
+            </section> */}
 
             {/* Stats */}
             <section className="px-8 py-24 border-t border-border relative z-10">
@@ -128,10 +130,10 @@ const About = () => {
                     <StaggerContainer className="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
                         {stats.map((s) => (
                             <StaggerItem key={s.label}>
-                                <p className="font-display text-6xl md:text-7xl font-bold text-muted-foreground/30 mb-2">
+                                <p className="font-display text-6xl md:text-7xl font-bold text-black mb-2">
                                     <CountUp target={s.value} />
                                 </p>
-                                <p className="text-xs tracking-[0.2em] font-semibold text-foreground">{s.label}</p>
+                                <p className="text-sm tracking-[0.2em] font-semibold text-black">{s.label}</p>
                             </StaggerItem>
                         ))}
                     </StaggerContainer>

@@ -118,7 +118,7 @@ export default function Navigation() {
           <Link
             href="https://www.imdb.com"
             target="_blank"
-            className="bg-[#fccb06] text-black font-bold px-8 py-2.5 rounded-full hover:bg-[#e3b605] transition-colors"
+            className="bg-[#fccb06] text-black font-bold px-8 py-2.5 rounded-md hover:bg-[#e3b605] transition-colors"
           >
             IMDb
           </Link>
