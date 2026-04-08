@@ -117,7 +117,7 @@ const ExpertiseCard = ({ item, index }: { item: ExpertiseItem; index: number }) 
 
 const ExpertiseGrid = () => {
     return (
-        <section id="expertise" className="min-h-screen flex flex-col items-center justify-center px-4 md:px-12 py-20 bg-background">
+        <section id="expertise" className="min-h-screen font-[Poppins] flex flex-col items-center justify-center px-4 md:px-12 py-20 bg-background">
             <motion.h2
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}

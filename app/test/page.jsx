@@ -295,7 +295,7 @@ export default function SelectedWorks() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
-                className="text-3xl pt-32 text-center -mb-20 md:text-5xl font-bold text-foreground tracking-tight"
+                className="text-3xl font-[Poppins] pt-32 text-center -mb-20 md:text-5xl font-bold text-foreground tracking-tight"
             >
                 PROJECTS
             </motion.h2>
@@ -328,7 +328,7 @@ export default function SelectedWorks() {
                             <div
                                 key={project.id}
                                 ref={(el) => (brandRefs.current[i] = el)}
-                                className={`text-[clamp(0.9rem,2vw,2rem)] font-[Geist_Mono] font-bold  lg:text-[clamp(1.2rem,2vw,2rem)] tracking-tighter transition-opacity text-[#ff6b35] duration-500 mb-0 lg:mb-1
+                                className={`text-[clamp(0.9rem,2vw,2rem)]  lg:text-[clamp(1.2rem,2vw,2rem)] tracking-tighter transition-opacity text-[#ff6b35] duration-500 mb-0 lg:mb-1
                                     ${i === 0 ? 'opacity-100' : 'opacity-30'}`}
                             >
                                 {project.brand}

@@ -12,6 +12,7 @@ import article5 from "@/assets/article-5.jpg";
 import marqueeHoverImg from "@/assets/marquee-hover.jpg";
 import Link from "next/link";
 import MarqueeWithHover from "@/components/MarqueeHover";
+import Navigation from "@/components/Navigation";
 
 const articles = [
     { tag: "NEWS", title: "Sreechith Vijayan Damodar: Master Cinematographer of Visual Storytelling", date: "May 11, 2024", author: "David Smith", image: '/i1.jpg' },
@@ -27,9 +28,9 @@ const brands = ["Sony Pictures", "Dharma", "Yash Raj Films", "Netflix India", "A
 
 const About = () => {
     return (
-        <div className="min-h-screen bg-white text-neutral-900 overflow-hidden">
+        <div className="min-h-screen font-[Poppins] bg-white text-neutral-900 overflow-hidden">
             {/* Nav */}
-
+            <Navigation />
 
             {/* Hero Image */}
             <section className="relative">

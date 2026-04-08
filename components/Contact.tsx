@@ -38,7 +38,7 @@ const Contact = () => {
     };
 
     return (
-        <section id="contact" className="min-h-[80vh] flex flex-col items-center justify-center px-4 md:px-12 py-24 bg-background border-t border-border">
+        <section id="contact" className="min-h-[80vh] font-[Poppins] flex flex-col items-center justify-center px-4 md:px-12 py-24 bg-background border-t border-border">
             <div className="w-full max-w-6xl">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -71,7 +71,7 @@ const Contact = () => {
                                 </span>
                                 <div>
                                     <h4 className="text-sm text-muted-foreground tracking-widest mb-1">Email</h4>
-                                    <a href="mailto:hello@dopsree.com" className="text-xl font-medium">hello@dopsree.com</a>
+                                    <a href="mailto:sreechithvijayandop@gmail.com" className="text-xl font-medium">sreechithvijayandop@gmail.com</a>
                                 </div>
                             </div>
 
@@ -81,7 +81,7 @@ const Contact = () => {
                                 </span>
                                 <div>
                                     <h4 className="text-sm text-muted-foreground uppercase tracking-widest mb-1">Phone</h4>
-                                    <a href="tel:+919876543210" className="text-xl font-medium">+91 98765 43210</a>
+                                    <a href="tel: +9196991396720" className="text-xl font-medium"> +91 96991 39672</a>
                                 </div>
                             </div>
                         </div>

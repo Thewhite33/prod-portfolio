@@ -5,11 +5,10 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 const NAV_ITEMS = [
-  { label: 'Home', id: 'home', link: '/' },
-  { label: 'Projects', id: 'project', link: '/' },
-  { label: 'About', id: 'about', link: '/' },
-  { label: 'Expertise', id: 'expertise', link: '/' },
-  { label: 'Contact', id: 'contact', link: '/' },
+  { label: 'Home', id: 'home', link: '/', hasLink: false },
+  { label: 'Projects', id: 'project', link: '/categories', hasLink: true },
+  { label: 'About', id: 'about', link: '/about', hasLink: true },
+  { label: 'Contact', id: 'contact', link: '/', hasLink: false },
 ];
 
 export default function Navigation() {
@@ -96,26 +95,31 @@ export default function Navigation() {
           }
         `}
       >
-        <div className={`font-bold font-[Geist_Mono] text-2xl tracking-wide z-[1001] transition-colors ${isMobileMenuOpen ? 'text-black' : ''}`}>
-          DOP SREE
-        </div>
+        <Link href={'/'}>
+          <div className={`font-semibold text-2xl tracking-wide z-[1001] transition-colors ${isMobileMenuOpen ? 'text-black' : ''}`}>
+            DOP SREE
+          </div>
+        </Link>
 
-        <div className="hidden md:flex gap-8 items-center text-base font-medium">
+
+        <div className="hidden font-[Poppins] md:flex gap-8 items-center text-base font-medium">
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.label}
               // href={`#${item.id}`}
-              href={pathname === '/categories' ? `${item.link}` : `#${item.id}`}
+              href={item.hasLink ? item.link : "/"}
               onClick={(e) => {
-                if (pathname !== '/categories') {
-                  handleScrollTo(e, item.id);
+                if (!item.hasLink) {
+                  if (pathname === "/") {
+                    e.preventDefault();
+                    handleScrollTo(e, item.id);
+                  }
+                  // else → allow normal navigation to "/"
                 }
               }}
               className={`
-                transition-all duration-200 pb-1 border-b-2 cursor-pointer
-                ${activeSection === item.id
-                  ? 'text-[#ff6b35] border-[#ff6b35]'
-                  : 'border-transparent hover:text-[#ff6b35]'}
+                transition-all duration-200 cursor-pointer
+                underline-offset-0
               `}
             >
               {item.label}
@@ -123,7 +127,7 @@ export default function Navigation() {
           ))}
 
           <Link
-            href="https://www.imdb.com"
+            href="https://www.imdb.com/name/nm7760250/?ref_=fn_t_1"
             target="_blank"
             className="bg-[#fccb06] text-black font-bold px-8 py-2.5 rounded-md hover:bg-[#e3b605] transition-colors"
           >

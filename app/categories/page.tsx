@@ -413,7 +413,7 @@ const Projects = () => {
         projects.findIndex((p) => p.title === project.title && p.category === project.category);
 
     return (
-        <div className="min-h-screen bg-foreground text-primary-foreground">
+        <div className="min-h-screen font-[Poppins] bg-foreground text-primary-foreground">
             {/* Hero */}
             <Navigation />
             <section className="relative h-[340px] md:h-[420px] overflow-hidden flex items-end">
