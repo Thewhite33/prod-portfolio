@@ -33,7 +33,7 @@ const About = () => {
             <Navigation />
 
             {/* Hero Image */}
-            <section className="relative">
+            <section className="relative -mt-15">
                 <motion.div
                     initial={{ opacity: 0, scale: 1.1 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -61,7 +61,7 @@ const About = () => {
                             initial={{ opacity: 0, y: 50 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.9, delay: 0.8, ease: [0.25, 0.4, 0.25, 1] }}
-                            className="font-display text-5xl md:text-7xl lg:text-8xl font-bold text-neutral-900"
+                            className="font-display text-4xl md:text-6xl italic lg:text-8xl font-bold text-neutral-900"
                         >
                             About
                         </motion.h1>
@@ -119,7 +119,7 @@ const About = () => {
                     <div>
                         <FadeIn delay={0.1}>
                             <p className="text-lg md:text-xl text-neutral-600 leading-relaxed mb-6">
-                                Born in Kappuzha, Kerala, and now based in Mumbai, Sreechith Vijayan Damodar has established himself as a versatile voice in contemporary Indian cinematography.
+                                Born in Alappuzha, Kerala, and now based in Mumbai, Sreechith Vijayan Damodar has established himself as a versatile voice in contemporary Indian cinematography.
                             </p>
                         </FadeIn>
                         <FadeIn delay={0.2}>
