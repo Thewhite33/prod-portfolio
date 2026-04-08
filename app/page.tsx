@@ -4,6 +4,7 @@ import Gallery from '@/components/Gallery';
 import SelectedWorks from './test/page';
 import About from '@/components/About';
 import ExpertiseGrid from '@/components/ExpertiseGrid';
+import Contact from '@/components/Contact';
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
       <SelectedWorks/>
       <About/>
       <ExpertiseGrid/>
+      <Contact/>
       {/* <Hero /> */}
     </main>
   );

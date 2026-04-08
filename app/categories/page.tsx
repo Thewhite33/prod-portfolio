@@ -3,6 +3,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowLeft } from "lucide-react";
 import { useRouter } from "next/navigation";
+import Navigation from "@/components/Navigation";
 
 const categories = [
     "All",
@@ -57,14 +58,14 @@ const projects: Project[] = [
     // SHORT FILMS
     {
         title: "Transistor",
-        image: "https://img.youtube.com/vi/q-F3iITwNDw/maxresdefault.jpg",
+        image: "https://m.media-amazon.com/images/S/pv-target-images/909ed98fec14b3617d9b699b39798d8cbeedce1c6ca5631e2a5589ae0385a558.__SX990__SY558__QL60__._TTW_.jpg",
         category: "Short Film",
         company: "AMAZON MINITV",
         link: "https://www.amazon.in/minitv/tp/934c89d0-8820-4a21-b8be-2accfad8e69d",
     },
     {
         title: "Dhavak",
-        image: "https://img.youtube.com/vi/q-F3iITwNDw/maxresdefault.jpg",
+        image: "https://m.media-amazon.com/images/S/pv-target-images/c0cfcc3287b568c3e1c6ab081c28c9907904862b5b91d2899a1c05567d8248e7.__SX990__SY558__QL60__._TTW_.jpg",
         category: "Short Film",
         company: "AMAZON MINITV",
         link: "https://www.amazon.in/minitv/tp/b8235130-a88c-4fd6-a190-d5227a19d33c",
@@ -79,7 +80,7 @@ const projects: Project[] = [
     },
     {
         title: "Tasalli Se",
-        image: "https://img.youtube.com/vi/q-F3iITwNDw/maxresdefault.jpg",
+        image: "https://m.media-amazon.com/images/S/pv-target-images/391024617a183a52cac1cae77b7e7cf7ba1a321e7e6ed80372acfe97a634ad18.__SX990__SY558__QL60__._TTW_.jpg",
         category: "Short Film",
         company: "AMAZON MINITV",
         link: "https://www.amazon.in/minitv/tp/1ba0c1eb-1a48-4f11-b9c5-df87bf132a6e",
@@ -127,7 +128,7 @@ const projects: Project[] = [
     },
     {
         title: "Acnes Women's Face Pack TVC",
-        image: "https://img.youtube.com/vi/VtDGTdNLnrM/maxresdefault.jpg",
+        image: "https://i3.ytimg.com/vi/VtDGTdNLnrM/hqdefault.jpg",
         category: "Commercials",
         company: "ACNES",
         video: "https://www.youtube.com/watch?v=VtDGTdNLnrM",
@@ -257,7 +258,7 @@ const projects: Project[] = [
     },
     {
         title: "Reach For Better: Ep 1 – Stay Resilient",
-        image: "https://img.youtube.com/vi/TSEUVPc77lM/maxresdefault.jpg",
+        image: "https://img.youtube.com/vi/TSEUVPc77lM/sddefault.jpg",
         category: "Documentary",
         company: "REACH FOR BETTER",
         video: "https://www.youtube.com/watch?v=TSEUVPc77lM",
@@ -414,6 +415,7 @@ const Projects = () => {
     return (
         <div className="min-h-screen bg-foreground text-primary-foreground">
             {/* Hero */}
+            {/* <Navigation /> */}
             <section className="relative h-[340px] md:h-[420px] overflow-hidden flex items-end">
                 <img
                     src={'/i1.jpg'}
