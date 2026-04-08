@@ -7,6 +7,7 @@ export default function Hero() {
       gallery.scrollIntoView({ behavior: 'smooth' });
     }
   };
+  
 
   return (
     <section className="relative w-full h-[100dvh] overflow-hidden">
@@ -32,12 +33,12 @@ export default function Hero() {
 
       {/* HERO TEXT — Bottom Left */}
       <div className="absolute bottom-8 left-12 z-[3] text-left">
-        <h1 className="text-[clamp(3.5rem,9vw,9rem)] tracking-wider leading-[0.9] uppercase mb-2 text-white">
+        <h1 className="text-[clamp(3.5rem,9vw,9rem)] font-semibold font-[Geist_Mono] tracking-wider leading-[0.9] uppercase mb-2 text-white">
           Sreechith
         </h1>
 
-        <h2 className="text-[clamp(2.5rem,6vw,6rem)] font-normal tracking-wider leading-none text-white">
-          Vijayan Damodar
+        <h2 className="text-[clamp(2.5rem,6vw,6rem)] font-semibold font-[Geist_Mono] tracking-wider leading-none text-white">
+          VIJAYAN DAMODAR
         </h2>
       </div>
 

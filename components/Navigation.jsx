@@ -96,8 +96,8 @@ export default function Navigation() {
           }
         `}
       >
-        <div className={`text-2xl font-normal tracking-wide z-[1001] transition-colors ${isMobileMenuOpen ? 'text-black' : ''}`}>
-          DOP Sree
+        <div className={`font-bold font-[Geist_Mono] text-2xl tracking-wide z-[1001] transition-colors ${isMobileMenuOpen ? 'text-black' : ''}`}>
+          DOP SREE
         </div>
 
         <div className="hidden md:flex gap-8 items-center text-base font-medium">

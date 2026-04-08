@@ -29,7 +29,7 @@ const About = () => {
     return (
         <div className="min-h-screen bg-white text-neutral-900 overflow-hidden">
             {/* Nav */}
-            
+
 
             {/* Hero Image */}
             <section className="relative">
@@ -86,8 +86,12 @@ const About = () => {
                                 transition={{ duration: 0.3 }}
                                 className="aspect-[3/4] rounded-2xl bg-neutral-100 mb-6 overflow-hidden relative shadow-2xl"
                             >
-                                <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/30 to-transparent" />
-                                <span className="absolute bottom-4 left-4 text-white/70 text-sm">Portrait</span>
+                                <img
+                                    src='/dp.png'
+                                    alt="Cinematic film set"
+                                    className="w-full h-full object-cover"
+                                />
+                                {/* <span className="absolute bottom-4 left-4 text-white/70 text-sm">Portrait</span> */}
                             </motion.div>
                             <StaggerContainer className="flex gap-4">
                                 {[
@@ -131,13 +135,13 @@ const About = () => {
                         <FadeIn delay={0.4}>
                             <div className="flex gap-16">
                                 <div>
-                                    <p className="font-display text-5xl font-bold text-neutral-200">
+                                    <p className="font-display text-5xl font-bold text-black">
                                         <CountUp target={10} />
                                     </p>
                                     <p className="text-xs tracking-[0.2em] font-semibold text-neutral-900 mt-1">YEARS OF EXPERIENCE</p>
                                 </div>
                                 <div>
-                                    <p className="font-display text-5xl font-bold text-neutral-200">
+                                    <p className="font-display text-5xl font-bold text-black">
                                         <CountUp target={100} />
                                     </p>
                                     <p className="text-xs tracking-[0.2em] font-semibold text-neutral-900 mt-1">COMPLETED PROJECTS</p>
