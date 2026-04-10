@@ -15,7 +15,7 @@ import MarqueeWithHover from "@/components/MarqueeHover";
 import Navigation from "@/components/Navigation";
 
 const articles = [
-    { tag: "NEWS", title: "Sreechith Vijayan Damodar: Master Cinematographer of Visual Storytelling", date: "May 11, 2024", author: "David Smith", image: '/i1.jpg' },
+    { tag: "NEWS", title: "Sreechith Vijayyan: Master Cinematographer of Visual Storytelling", date: "May 11, 2024", author: "David Smith", image: '/i1.jpg' },
     { tag: "NEWS", title: "Bollywood films that challenged stereotypes artistically in 2023", date: "Dec 8, 2023", author: "John Davis", image: '/i1.jpg' },
     { tag: "TIPS & TRICKS", title: "'Dhak Dhak' movie review: No more pillion riding", date: "Oct 14, 2023", author: "Michael Carter", image: '/i1.jpg' },
     { tag: "NEWS", title: "'Dhak Dhak': A biker film with heart, humour | Movie Review", date: "Oct 13, 2023", author: "Michael Carter", image: '/i1.jpg' },
@@ -119,7 +119,7 @@ const About = () => {
                     <div>
                         <FadeIn delay={0.1}>
                             <p className="text-lg md:text-xl text-neutral-600 leading-relaxed mb-6">
-                                Born in Alappuzha, Kerala, and now based in Mumbai, Sreechith Vijayan Damodar has established himself as a versatile voice in contemporary Indian cinematography.
+                                Born in Alappuzha, Kerala, and now based in Mumbai, Sreechith Vijayyan Damodar has established himself as a versatile voice in contemporary Indian cinematography.
                             </p>
                         </FadeIn>
                         <FadeIn delay={0.2}>

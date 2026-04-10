@@ -38,7 +38,7 @@ export default function Hero() {
         </h1>
 
         <h2 className="text-[clamp(2.5rem,6vw,6rem)] font-semibold  tracking-wider leading-none text-white">
-          VIJAYAN DAMODAR
+          Vijayyan
         </h2>
       </div>
 
