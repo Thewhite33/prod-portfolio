@@ -32,7 +32,7 @@ export default function Hero() {
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-[2]" />
 
       {/* HERO TEXT — Bottom Left */}
-      <div className="absolute bottom-8 left-12 z-[3] text-left">
+      <div className="absolute bottom-48 md:bottom-8 left-12 z-[3] text-left">
         <h1 className="text-[clamp(3.5rem,9vw,9rem)] font-semibold  tracking-wider leading-[0.9] uppercase mb-2 text-white">
           Sreechith
         </h1>

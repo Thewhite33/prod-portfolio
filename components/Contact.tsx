@@ -70,8 +70,8 @@ const Contact = () => {
                                     <Mail size={20} />
                                 </span>
                                 <div>
-                                    <h4 className="text-sm text-muted-foreground tracking-widest mb-1">Email</h4>
-                                    <a href="mailto:sreechithvijayandop@gmail.com" className="text-xl font-medium">sreechithvijayandop@gmail.com</a>
+                                    <h4 className="text-xs md:text-sm text-muted-foreground tracking-widest mb-1">Email</h4>
+                                    <a href="mailto:sreechithvijayandop@gmail.com" className="text-xs md:text-xl font-medium">sreechithvijayandop@gmail.com</a>
                                 </div>
                             </div>
 
@@ -80,8 +80,8 @@ const Contact = () => {
                                     <Phone size={20} />
                                 </span>
                                 <div>
-                                    <h4 className="text-sm text-muted-foreground uppercase tracking-widest mb-1">Phone</h4>
-                                    <a href="tel: +9196991396720" className="text-xl font-medium"> +91 96991 39672</a>
+                                    <h4 className="text-xs md:text-sm text-muted-foreground tracking-widest mb-1">Phone</h4>
+                                    <a href="tel: +9196991396720" className="text-xs md:text-xl font-medium"> +91 96991 39672</a>
                                 </div>
                             </div>
                         </div>

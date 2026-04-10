@@ -153,8 +153,17 @@ export default function Navigation() {
           {NAV_ITEMS.map((item) => (
             <a
               key={item.label}
-              href={`#${item.id}`}
-              onClick={(e) => handleScrollTo(e, item.id)}
+              // href={`#${item.id}`}
+              href={item.hasLink ? item.link : "/"}
+              onClick={(e) => {
+                if (!item.hasLink) {
+                  if (pathname === "/") {
+                    e.preventDefault();
+                    handleScrollTo(e, item.id);
+                  }
+                  // else → allow normal navigation to "/"
+                }
+              }}
               className={`
                 text-2xl font-medium transition-colors cursor-pointer
                 ${activeSection === item.id ? 'text-[#ff6b35]' : 'text-black'}
