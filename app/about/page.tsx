@@ -41,9 +41,9 @@ const About = () => {
                     className="relative h-[60vh] md:h-[70vh] overflow-hidden"
                 >
                     <img
-                        src='/i1.jpg'
+                        src='/i3.jpg'
                         alt="Cinematic film set"
-                        className="w-full h-full object-cover"
+                        className="w-full h-full object-center"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-white via-white/30 to-transparent" />
                     <div className="absolute inset-0 bg-gradient-to-r from-white/60 to-transparent" />
