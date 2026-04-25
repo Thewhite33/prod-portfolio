@@ -418,7 +418,7 @@ const Projects = () => {
             <Navigation />
             <section className="relative h-[340px] md:h-[420px] overflow-hidden flex items-end">
                 <img
-                    src='https://img.youtube.com/vi/gYu2dEju6bI/maxresdefault.jpg'
+                    src='/i4.jpg'
                     alt="Hero background"
                     className="absolute inset-0 w-full h-full opacity-40"
                 />
