@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   Home,
@@ -28,6 +28,7 @@ export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const pathname = usePathname();
+  const router = useRouter();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -40,6 +41,12 @@ export default function Navigation() {
   const handleScrollTo = (e, id) => {
     e.preventDefault();
     setIsOpen(false);
+
+    if (pathname !== '/') {
+      // Not on home page — navigate there with a scrollTo query param
+      router.push(`/?scrollTo=${id}`);
+      return;
+    }
 
     if (id === 'home') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -83,9 +90,19 @@ export default function Navigation() {
 
         <div className="hidden md:flex items-center gap-8">
           {NAV_ITEMS.map((item) => (
-            <Link key={item.label} href={item.link}>
-              {item.label}
-            </Link>
+            item.hasLink ? (
+              <Link key={item.label} href={item.link}>
+                {item.label}
+              </Link>
+            ) : (
+              <a
+                key={item.label}
+                href="#"
+                onClick={(e) => handleScrollTo(e, item.id)}
+              >
+                {item.label}
+              </a>
+            )
           ))}
           <Link
             href="https://www.imdb.com/name/nm7760250/?ref_=fn_t_1"
@@ -150,12 +167,12 @@ export default function Navigation() {
                     return (
                       <a
                         key={item.label}
-                        href={item.hasLink ? item.link : '/'}
+                        href={item.hasLink ? item.link : '#'}
                         onClick={(e) => {
-                          if (!item.hasLink && pathname === '/') {
-                            handleScrollTo(e, item.id);
-                          } else {
+                          if (item.hasLink) {
                             setIsOpen(false);
+                          } else {
+                            handleScrollTo(e, item.id);
                           }
                         }}
                         className="flex text-black items-center gap-4 px-4 py-3 rounded-xl 
@@ -187,7 +204,7 @@ export default function Navigation() {
 
                   {/* SOCIAL */}
                   <div className="flex gap-4 pt-2 text-black">
-                    <a href="#" className="p-2 rounded-lg hover:bg-gray-100">
+                    <a href="https://www.instagram.com/sreechith_vijayyan/" className="p-2 rounded-lg hover:bg-gray-100">
                       <Instagram size={20} />
                     </a>
                     <a href="#" className="p-2 rounded-lg hover:bg-gray-100">

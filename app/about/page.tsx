@@ -15,16 +15,57 @@ import MarqueeWithHover from "@/components/MarqueeHover";
 import Navigation from "@/components/Navigation";
 
 const articles = [
-    { tag: "NEWS", title: "Sreechith Vijayyan: Master Cinematographer of Visual Storytelling", date: "May 11, 2024", author: "David Smith", image: '/i1.jpg' },
-    { tag: "NEWS", title: "Bollywood films that challenged stereotypes artistically in 2023", date: "Dec 8, 2023", author: "John Davis", image: '/i1.jpg' },
-    { tag: "TIPS & TRICKS", title: "'Dhak Dhak' movie review: No more pillion riding", date: "Oct 14, 2023", author: "Michael Carter", image: '/i1.jpg' },
-    { tag: "NEWS", title: "'Dhak Dhak': A biker film with heart, humour | Movie Review", date: "Oct 13, 2023", author: "Michael Carter", image: '/i1.jpg' },
-    { tag: "STORIES", title: "Transistor Review: A Poignant Short Film Rooted In The Urgency Of History", date: "Jul 30, 2021", author: "David Smith", image: '/i1.jpg' },
+    {
+        tag: "NEWS",
+        title: "Sreechith Vijayyan: Master Cinematographer of Visual Storytelling",
+        date: "May 2024",
+        author: "YouxTalks",
+        image: "https://youxtalks.com/wp-content/uploads/2024/05/SHREECHIT-1.png",
+        link: "https://youxtalks.com/entertainment/sreechith-vijayan-damodar-master-cinematographer-of-visual-storytelling/"
+    },
+    {
+        tag: "NEWS",
+        title: "Bollywood films that challenged stereotypes artistically in 2023",
+        date: "Dec 8, 2023",
+        author: "WION",
+        image: "https://cdn.wionews.com/sites/default/files/2023/12/08/398036-untitled-design.jpg",
+        link: "https://www.wionews.com/entertainment/bollywood/news-bollywood-films-that-challenged-stereotypes-artistically-in-2023-yearender-667616"
+    },
+    {
+        tag: "REVIEW",
+        title: "'Dhak Dhak' movie review: No more pillion riding",
+        date: "Oct 14, 2023",
+        author: "Mid-Day",
+        image: "https://m.media-amazon.com/images/M/MV5BNGRiODk4ZDYtMmFkYy00OWM0LTk0NGQtYzhmZjE5NDVjYTcxXkEyXkFqcGc@._V1_FMjpg_UX819_.jpg",
+        link: "https://www.mid-day.com/entertainment/bollywood-news/article/dhak-dhak-movie-review-no-more-pillion-riding-23314273"
+    },
+    {
+        tag: "REVIEW",
+        title: "'Dhak Dhak': A biker film with heart, humour",
+        date: "Oct 13, 2023",
+        author: "OnManorama",
+        image: "https://img.onmanorama.com/content/dam/mm/en/entertainment/movie-reviews/images/2023/10/13/dhak-dhak-movie-review.jpg?w=1120&h=583",
+        link: "https://www.onmanorama.com/entertainment/movie-reviews/2023/10/13/dhak-dhak-movie-review-bollywood-tarun-dudeja-dia-mirza.html"
+    },
+    {
+        tag: "STORIES",
+        title: "Transistor Review: A Poignant Short Film",
+        date: "Jul 30, 2021",
+        author: "Film Companion",
+        image: "https://media.assettype.com/film-companion%2Fimport%2Fwp-content%2Fuploads%2F2021%2F07%2FFC_Ahsaas-Channa-starrer-short-film-Transistor-2.jpg?w=640",
+        link: "https://www.filmcompanion.in/amp/story/reviews/transistor-review-a-poignant-short-film-rooted-in-the-urgency-of-history-amazon-minitv"
+    },
+    {
+        tag: "REVIEW",
+        title: "Dhak Dhak Movie Review: Sweet Joy Ride",
+        date: "Oct 2023",
+        author: "LatestLY",
+        image: "https://m.media-amazon.com/images/M/MV5BNGRiODk4ZDYtMmFkYy00OWM0LTk0NGQtYzhmZjE5NDVjYTcxXkEyXkFqcGc@._V1_FMjpg_UX819_.jpg",
+        link: "https://www.latestly.com/entertainment/bollywood/dhak-dhak-movie-review-dia-mirza-ratna-pathak-shah-fatima-sana-shaikh-and-sanjana-sanghi-are-endearing-in-this-sweet-joy-ride-latestly-exclusive-5482365.html"
+    }
 ];
 
 const brands = ["Sony Pictures", "Dharma", "Yash Raj Films", "Netflix India", "Amazon Prime", "Zee Studios"];
-
-
 
 const About = () => {
     return (
@@ -38,12 +79,12 @@ const About = () => {
                     initial={{ opacity: 0, scale: 1.1 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 1.4, ease: [0.25, 0.4, 0.25, 1] }}
-                    className="relative h-[60vh] md:h-[70vh] overflow-hidden"
+                    className="relative  overflow-hidden"
                 >
                     <img
                         src='/i3.jpg'
                         alt="Cinematic film set"
-                        className="w-full h-full object-center"
+                        className="w-full h-full"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-white via-white/30 to-transparent" />
                     <div className="absolute inset-0 bg-gradient-to-r from-white/60 to-transparent" />
@@ -163,26 +204,24 @@ const About = () => {
                     <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mb-6">
                         {articles.slice(0, 3).map((a, i) => (
                             <StaggerItem key={i}>
-                                <motion.div
-                                    whileHover={{ y: -6 }}
-                                    transition={{ duration: 0.3 }}
-                                    className="group cursor-pointer"
-                                >
-                                    <div className="relative aspect-[4/3] rounded-xl overflow-hidden mb-4">
-                                        <motion.img
-                                            src={a.image}
-                                            alt={a.title}
-                                            className="w-full h-full object-cover"
-                                            whileHover={{ scale: 1.05 }}
-                                            transition={{ duration: 0.5 }}
-                                        />
-                                    </div>
-                                    <span className="text-amber-500 text-xs font-semibold tracking-wider uppercase">{a.tag}</span>
-                                    <h3 className="font-display text-base font-bold text-white mt-2 mb-2 leading-snug group-hover:text-amber-400 transition-colors duration-300">
-                                        {a.title}
-                                    </h3>
-                                    <p className="text-xs text-neutral-500">{a.author}  ·  {a.date}</p>
-                                </motion.div>
+                                <Link href={a.link} target="_blank">
+                                    <motion.div className="group cursor-pointer">
+                                        <div className="relative aspect-[4/3] rounded-xl overflow-hidden mb-4">
+                                            <motion.img
+                                                src={a.image}
+                                                alt={a.title}
+                                                className="w-full h-full object-cover"
+                                                whileHover={{ scale: 1.05 }}
+                                                transition={{ duration: 0.5 }}
+                                            />
+                                        </div>
+                                        <span className="text-amber-500 text-xs font-semibold tracking-wider uppercase">{a.tag}</span>
+                                        <h3 className="font-display text-base font-bold text-white mt-2 mb-2 leading-snug group-hover:text-amber-400 transition-colors duration-300">
+                                            {a.title}
+                                        </h3>
+                                        <p className="text-xs text-neutral-500">{a.author}  ·  {a.date}</p>
+                                    </motion.div>
+                                </Link>
                             </StaggerItem>
                         ))}
                     </StaggerContainer>
@@ -190,11 +229,8 @@ const About = () => {
                     <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                         {articles.slice(3).map((a, i) => (
                             <StaggerItem key={i}>
-                                <motion.div
-                                    whileHover={{ y: -6 }}
-                                    transition={{ duration: 0.3 }}
-                                    className="group cursor-pointer"
-                                >
+                                <Link href={a.link} target="_blank">
+                                    <motion.div className="group cursor-pointer">
                                     <div className="relative aspect-[4/3] rounded-xl overflow-hidden mb-4">
                                         <motion.img
                                             src={a.image}
@@ -210,6 +246,7 @@ const About = () => {
                                     </h3>
                                     <p className="text-xs text-neutral-500">{a.author}  ·  {a.date}</p>
                                 </motion.div>
+                                </Link>
                             </StaggerItem>
                         ))}
                     </StaggerContainer>

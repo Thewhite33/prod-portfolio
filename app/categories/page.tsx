@@ -542,7 +542,7 @@ const Projects = () => {
                                         )}
 
                                         {/* External link (Amazon miniTV / Hotstar / ZEE5) */}
-                                        {!project.video && project.link && (
+                                        {/* {!project.video && project.link && (
                                             <a
                                                 href={project.link}
                                                 target="_blank"
@@ -554,10 +554,10 @@ const Projects = () => {
                                                     Watch Now ↗
                                                 </span>
                                             </a>
-                                        )}
+                                        )} */}
 
                                         {/* Play button — shown when video available and not playing */}
-                                        {project.video && !isPlaying && (
+                                        {/* {project.video && !isPlaying && (
                                             <button
                                                 onClick={(e) => handlePlayClick(e, globalIndex)}
                                                 className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-14 h-14 bg-white/90 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 hover:scale-110 hover:bg-white cursor-pointer z-30 shadow-xl"
@@ -565,7 +565,7 @@ const Projects = () => {
                                             >
                                                 <div className="w-0 h-0 border-l-[14px] border-l-black border-t-[9px] border-t-transparent border-b-[9px] border-b-transparent ml-1" />
                                             </button>
-                                        )}
+                                        )} */}
 
                                         {/* Category badge */}
                                         <div className="absolute top-3 left-3 z-10">
@@ -575,7 +575,7 @@ const Projects = () => {
                                         </div>
 
                                         {/* Hover overlay */}
-                                        <div className="absolute inset-0 bg-foreground/60 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl pointer-events-none" />
+                                        {/* <div className="absolute inset-0 bg-foreground/60 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl pointer-events-none" /> */}
                                     </div>
 
                                     {/* Info */}

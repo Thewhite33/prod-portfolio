@@ -90,7 +90,7 @@ const Contact = () => {
                             <h4 className="text-sm text-muted-foreground uppercase tracking-widest mb-6">Socials</h4>
                             <div className="flex gap-4">
                                 {[
-                                    { icon: Instagram, href: "https://instagram.com" },
+                                    { icon: Instagram, href: "https://www.instagram.com/sreechith_vijayyan/" },
                                     { icon: Twitter, href: "https://twitter.com" },
                                     { icon: Linkedin, href: "https://linkedin.com" },
                                     { icon: Facebook, href: "https://facebook.com" },
