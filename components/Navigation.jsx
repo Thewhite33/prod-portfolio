@@ -76,6 +76,7 @@ export default function Navigation() {
       {/* NAVBAR */}
       <nav
         className={`
+          font-[Poppins]
           fixed top-0 left-0 w-full px-6 py-4 z-[1000]
           flex justify-between items-center transition-all
           ${isScrolled
